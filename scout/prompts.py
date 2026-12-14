@@ -69,4 +69,7 @@ You are given verified statistics computed from real postings. Rules:
 - suggested_title: the best title to advertise under, chosen from the most common titles provided.
 - outlook_reason: ONE sentence explaining why the given rating fits, mentioning how many of the 4 demand-pressure
   signals are present. A recent-postings signal alone means employers are active, not that talent is scarce.
+- Describe time windows exactly as the statistics give them (for example "under 14 days"); never say "within a week"
+  unless the 7-day count equals the total.
+- Mention a skill only if it appears in the statistics; prefer skills named by several postings.
 - If evidence is thin, say so plainly."""

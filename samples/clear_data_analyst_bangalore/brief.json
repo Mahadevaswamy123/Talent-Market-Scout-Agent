@@ -1,0 +1,50 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "summary": "Bangalore sees 24 active Data Analyst postings, with 21 posted in the last 7 days and a median age of 4.1 days across 23 distinct employers. Annual compensation ranges from INR 1.45 million to INR 1.95 million, with a median of INR 1.70 million. The most frequently required skills are SQL (appearing in 75 % of postings) and Python (in 50 %).",
+  "insights": [
+    {
+      "statement": "24 relevant postings found (Adzuna reports about 202 keyword matches in total); 24 of 24 dated postings are under 14 days old (median age 4.1 days).",
+      "confidence": "Medium",
+      "postings_behind": 24
+    },
+    {
+      "statement": "Top hiring employers: BlackRock (2), Target (1), Cisco (1), Magna International, Inc (1), Future Standard (1), out of 23 distinct employers.",
+      "confidence": "Medium",
+      "postings_behind": 24
+    },
+    {
+      "statement": "8% of relevant postings disclose employer-stated pay (2 of 24); Adzuna's own estimates were ignored.",
+      "confidence": "Medium",
+      "postings_behind": 24
+    },
+    {
+      "statement": "Median pay is INR 1,700,000 per year; the middle 50% earn 1,575,000 to 1,825,000.",
+      "confidence": "Low",
+      "postings_behind": 2
+    },
+    {
+      "statement": "Most requested skills, as a share of the 4 postings that list skills: SQL (75%), Python (50%), PySpark (25%), SAS (25%), PL/SQL (25%), Data modeling (25%).",
+      "confidence": "Low",
+      "postings_behind": 4
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Data Analyst",
+    "salary_band": null,
+    "top_skills": [
+      "SQL"
+    ]
+  },
+  "hiring_outlook": {
+    "rating": "Favourable",
+    "reason": "Only one of the four demand\u2011pressure signals is present, so the hiring outlook is favourable."
+  },
+  "run_notes": {
+    "questions_and_answers": [],
+    "postings_fetched": 100,
+    "postings_analysed": 24,
+    "assumptions": [],
+    "warnings": []
+  }
+}
