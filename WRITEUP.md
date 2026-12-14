@@ -9,6 +9,35 @@ I built the agent as a map of small steps instead of one big prompt. Each step i
 steps share one typed state: the request, the questions and answers, the search plan, the postings, the statistics and the
 brief. Fields that several steps write to (like warnings) append instead of overwrite, so parallel batches don't lose data.
 
+```mermaid
+graph TD
+    begin([start]) --> intake
+    intake --> assess_clarity
+    assess_clarity -. "unclear" .-> ask_user
+    ask_user --> assess_clarity
+    assess_clarity -. "clear" .-> plan_search
+    plan_search --> approve_plan
+    approve_plan --> fetch_agent
+    fetch_agent -. "tool calls" .-> run_tools
+    run_tools --> fetch_agent
+    fetch_agent -. "no search made" .-> fallback_fetch
+    fetch_agent -. "done" .-> filter_dedupe
+    fallback_fetch --> filter_dedupe
+    filter_dedupe -. "too few, max 2 times" .-> broaden
+    broaden --> fetch_agent
+    filter_dedupe -. "enough" .-> analyse_batch
+    filter_dedupe -. "no postings" .-> write_brief
+    analyse_batch --> merge_stats
+    merge_stats --> write_brief
+    write_brief --> save_memory
+    save_memory --> finish([end])
+    classDef pause fill:#ffe0b2,stroke:#e65100,stroke-width:2px
+    class ask_user,approve_plan pause
+```
+
+*The graph as built in the code. Solid arrows are fixed steps, dotted arrows are routing decisions made in the graph.
+The orange steps `ask_user` and `approve_plan` are the two pauses, and `analyse_batch` runs in parallel, once per batch of 40 postings.*
+
 Flow: intake, check clarity, plan the search, fetch postings, check there are enough, analyse, write the brief. The graph
 itself makes the two key decisions:
 1. **Is the request clear?** If not, ask the user; if yes, skip to planning.
