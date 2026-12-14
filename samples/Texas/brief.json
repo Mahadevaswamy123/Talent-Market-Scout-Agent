@@ -1,0 +1,67 @@
+{
+  "role": "Software Engineer",
+  "location": "Texas",
+  "summary": "In Texas there are 34 software engineer postings, all posted within the last week and with a median age of 0.4 days, indicating strong current hiring activity. Median annual compensation is $114,400, with the middle 50% ranging from $90,000 to $140,400. The most common required skills are Java and Python (each in 4 postings, 20% share) followed by Appian (3 postings, 15% share).",
+  "insights": [
+    {
+      "statement": "34 relevant postings found (Adzuna reports about 3,969 keyword matches in total); 34 of 34 dated postings are under 14 days old (median age 0.4 days).",
+      "confidence": "High",
+      "postings_behind": 34
+    },
+    {
+      "statement": "Top hiring employers: Pinnacle Technical Resources (9), Deloitte (6), Maximus (4), Oracle (4), JPMorgan Chase Bank, N.A. (3), out of 11 distinct employers.",
+      "confidence": "High",
+      "postings_behind": 34
+    },
+    {
+      "statement": "38% of relevant postings disclose employer-stated pay (13 of 34); Adzuna's own estimates were ignored.",
+      "confidence": "High",
+      "postings_behind": 34
+    },
+    {
+      "statement": "Median pay is USD 114,400 per year; the middle 50% earn 90,000 to 140,400 (1 postings with inconsistent pay were excluded).",
+      "confidence": "Medium",
+      "postings_behind": 13
+    },
+    {
+      "statement": "Most requested skills (share of postings naming them): Java (20%), Python (20%), Appian (15%), Django (10%), Ecostruxure (10%), Tridium Niagara (10%).",
+      "confidence": "Medium",
+      "postings_behind": 20
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Associate Engineer, Software Engineering",
+    "salary_band": {
+      "low": 90000,
+      "high": 140400,
+      "currency": "USD",
+      "period": "annual"
+    },
+    "top_skills": [
+      "Java",
+      "Python",
+      "Appian",
+      "Django",
+      "Ecostruxure",
+      "Tridium Niagara",
+      "Siemens Building Automation",
+      "AWS"
+    ]
+  },
+  "hiring_outlook": {
+    "rating": "Favourable",
+    "reason": "Only one of the four demand-pressure signals (very recent postings) is present, showing employers are actively hiring but talent scarcity is not evident."
+  },
+  "run_notes": {
+    "questions_and_answers": [
+      {
+        "question": "'Engineer' covers many professions. Which kind do you mean (for example software, civil, mechanical, electrical, data)?",
+        "answer": "software"
+      }
+    ],
+    "postings_fetched": 100,
+    "postings_analysed": 34,
+    "assumptions": [],
+    "warnings": []
+  }
+}

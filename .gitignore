@@ -1,0 +1,17 @@
+# secrets
+.env
+# the assessment document must never be committed
+Joveo_Talent_Agent_Assessment.pdf
+*.pdf
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# local-only notes for interview prep
+docs/EXPLAIN.md
+docs/LEARNING_GUIDE.md
+docs/FUNCTION_GUIDE.md
+docs/SUBMISSION_ANSWERS.md
+docs/*
+Joveo_Talent_Agent_Assessment.pdf
